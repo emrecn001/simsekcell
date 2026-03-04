@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimsekCell - Kampanyalar ve Fırsatlar</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for modern visuals -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Login View -->
+        <div id="login-view" class="view active"
+            style="align-items: center; justify-content: center; height: 100vh; background-color: var(--color-bg-light);">
+            <div
+                style="background: white; padding: 2.5rem; border-radius: 20px; box-shadow: var(--shadow-lg); width: 100%; max-width: 400px; text-align: center;">
+                <div
+                    style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 2rem;">
+                    <span style="font-size: 40px; line-height: 1;">⚡</span>
+                    <h1 style="color: var(--color-primary); font-weight: 800; font-size: 2rem; margin: 0;">SimsekCell
+                    </h1>
+                </div>
+                <h3 style="margin-bottom: 0.5rem; font-size: 1.25rem;">Giriş Yap</h3>
+                <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 2rem;">Fırsatlardan
+                    yararlanmak için giriş yapın.</p>
+
+                <form id="login-form">
+                    <div style="margin-bottom: 1rem; text-align: left;">
+                        <label
+                            style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-text-main);">Kullanıcı
+                            Numarası</label>
+                        <div
+                            style="display: flex; align-items: center; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 0 12px; background: white;">
+                            <i class="ph ph-phone" style="color: var(--color-text-muted); font-size: 1.2rem;"></i>
+                            <input type="text" id="login-phone" placeholder="5XX XXX XX XX" required
+                                style="width: 100%; border: none; padding: 12px; outline: none; font-size: 1rem; font-family: var(--font-main);">
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 2rem; text-align: left;">
+                        <label
+                            style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-text-main);">Şifre</label>
+                        <div
+                            style="display: flex; align-items: center; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 0 12px; background: white;">
+                            <i class="ph ph-lock" style="color: var(--color-text-muted); font-size: 1.2rem;"></i>
+                            <input type="password" id="login-password" placeholder="Şifreniz" required
+                                style="width: 100%; border: none; padding: 12px; outline: none; font-size: 1rem; font-family: var(--font-main);">
+                        </div>
+                    </div>
+                    <button type="submit" id="login-btn" class="btn btn-primary w-100"
+                        style="padding: 14px; font-size: 1.05rem;">Giriş Yap</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Dashboard View -->
+        <div id="dashboard-view" class="view">
+            <!-- Header -->
+            <header class="topbar"
+                style="display: flex; align-items: center; justify-content: space-between; width: 100%; position: relative; padding: 10px 20px; box-sizing: border-box;">
+                <div class="left-section" style="flex: 1; display: flex; align-items: center;">
+                    <h2 style="color: var(--color-primary); font-weight: 700; font-size: 1.25rem; margin: 0;">
+                        Kampanyalar</h2>
+                </div>
+
+                <div class="logo"
+                    style="display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
+                    <div style="display: flex; align-items: center; justify-content: center; gap: 10px;">
+                        <span style="font-size: 32px; line-height: 1;">⚡</span>
+                        <h1 style="color: var(--color-primary); font-weight: 800; font-size: 1.8rem; margin: 0;">
+                            SimsekCell</h1>
+                    </div>
+                    <p style="color: #666; font-size: 0.95rem; margin: 5px 0 0 0; font-weight: 500;">Hızını Yakala,
+                        Sınırları Aş! 🚀</p>
+                </div>
+
+                <div class="right-section"
+                    style="flex: 1; display: flex; flex-direction: column; align-items: flex-end; gap: 10px;">
+                    <!-- User Info Section -->
+                    <div
+                        style="display: flex; align-items: center; gap: 8px; background-color: var(--color-bg-light); padding: 6px 12px; border-radius: var(--radius-full); border: 1px solid var(--color-border);">
+                        <i class="ph ph-user-circle" style="font-size: 1.5rem; color: var(--color-primary);"></i>
+                        <div style="display: flex; flex-direction: column; text-align: right;">
+                            <span
+                                style="font-size: 0.85rem; font-weight: 700; color: var(--color-text-main); line-height: 1;">Emre
+                                Can Şimşek</span>
+                            <span id="header-user-phone"
+                                style="font-size: 0.75rem; color: var(--color-text-muted); line-height: 1.2;">5XX XXX XX
+                                XX</span>
+                        </div>
+                    </div>
+
+                    <nav style="display: flex; gap: 15px;">
+                        <a href="#"
+                            style="text-decoration: none; color: var(--color-text-main); font-weight: 500; font-size: 0.95rem;">Ana
+                            Sayfa</a>
+                        <a href="#"
+                            style="text-decoration: none; color: var(--color-text-main); font-weight: 500; font-size: 0.95rem;">İşlemler</a>
+                        <a href="#"
+                            style="text-decoration: none; color: var(--color-text-main); font-weight: 500; font-size: 0.95rem;">Mağaza</a>
+                        <a href="#"
+                            style="text-decoration: none; color: var(--color-text-main); font-weight: 500; font-size: 0.95rem;">İletişim
+                            Bilgileri</a>
+                    </nav>
+                </div>
+            </header>
+
+            <main class="dashboard-content">
+                <section class="campaigns-section">
+                    <h3 style="margin-bottom: 1rem; font-size: 1.125rem;">Size Özel Fırsatlar</h3>
+                    <div id="campaign-list" class="campaign-grid">
+                        <!-- Campaigns injected here by app.js -->
+                </section>
+
+                <!-- Modals Overlay -->
+                <div class="modal-overlay" id="modal-overlay">
+                    <!-- Campaign Detail Modal -->
+                    <div class="modal" id="modal-campaign-detail">
+                        <div class="modal-header"
+                            style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--color-border); padding-bottom: 1rem; margin-bottom: 1rem;">
+                            <h3 style="font-size: 1.25rem;">Kampanya Detayı</h3>
+                            <button class="close-modal"
+                                style="background:none; border:none; font-size:1.5rem; cursor:pointer; color:var(--color-primary);"><i
+                                    class="ph ph-x"></i></button>
+                        </div>
+                        <div class="modal-body" id="campaign-detail-content">
+                            <!-- Campaign details injected by JS -->
+                        </div>
+                        <div class="modal-footer" style="margin-top: 1.5rem;">
+                            <button class="btn btn-primary w-100" id="join-campaign-btn">Şimdi Yararlan</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Floating Notification -->
+            <div id="notification" class="notification hidden">
+                <i class="ph ph-check-circle"></i>
+                <span id="notification-msg">İşlem başarılı.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/store.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
